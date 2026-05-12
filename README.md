@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=taliano008" alt="taliano008" /></a> </p>
 
-- 🔭 I’m currently working on **Actnable**
+- 🔭 I’m currently working on 
 
 - 🌱 I’m currently learning **n8n, langflow, langchain, Agentic frameworks**
 
